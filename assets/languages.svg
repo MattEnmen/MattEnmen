@@ -5,27 +5,27 @@
 <text x="24" y="34" font-size="19" font-weight="bold" fill="#e6edf3">Lenguajes utilizados</text>
 <defs><clipPath id="bar"><rect x="24" y="52" width="552" height="12" rx="6"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="24.0000" y="52" width="194.2163" height="12" fill="#563d7c"/>
-<rect x="218.2163" y="52" width="151.0538" height="12" fill="#dea584"/>
-<rect x="369.2701" y="52" width="84.7167" height="12" fill="#3572A5"/>
-<rect x="453.9868" y="52" width="65.5390" height="12" fill="#89e051"/>
-<rect x="519.5258" y="52" width="28.0868" height="12" fill="#f1e05a"/>
-<rect x="547.6126" y="52" width="25.5226" height="12" fill="#e34c26"/>
-<rect x="573.1352" y="52" width="2.2587" height="12" fill="#000080"/>
-<rect x="575.3939" y="52" width="0.6061" height="12" fill="#79c0ff"/>
+<rect x="24.0000" y="52" width="194.2455" height="12" fill="#563d7c"/>
+<rect x="218.2455" y="52" width="151.0765" height="12" fill="#dea584"/>
+<rect x="369.3219" y="52" width="84.7294" height="12" fill="#3572A5"/>
+<rect x="454.0513" y="52" width="65.4660" height="12" fill="#89e051"/>
+<rect x="519.5173" y="52" width="28.0910" height="12" fill="#f1e05a"/>
+<rect x="547.6084" y="52" width="25.5264" height="12" fill="#e34c26"/>
+<rect x="573.1348" y="52" width="2.2590" height="12" fill="#000080"/>
+<rect x="575.3938" y="52" width="0.6062" height="12" fill="#79c0ff"/>
 </g>
 <circle cx="30" cy="87" r="5" fill="#563d7c"/>
 <text x="42" y="91" font-size="12" fill="#e6edf3"><title>CSS</title>CSS</text>
-<text x="284" y="91" text-anchor="end" font-size="12" fill="#b1bac4">35.18%</text>
+<text x="284" y="91" text-anchor="end" font-size="12" fill="#b1bac4">35.19%</text>
 <circle cx="314" cy="87" r="5" fill="#dea584"/>
 <text x="326" y="91" font-size="12" fill="#e6edf3"><title>Rust</title>Rust</text>
-<text x="568" y="91" text-anchor="end" font-size="12" fill="#b1bac4">27.36%</text>
+<text x="568" y="91" text-anchor="end" font-size="12" fill="#b1bac4">27.37%</text>
 <circle cx="30" cy="117" r="5" fill="#3572A5"/>
 <text x="42" y="121" font-size="12" fill="#e6edf3"><title>Python</title>Python</text>
 <text x="284" y="121" text-anchor="end" font-size="12" fill="#b1bac4">15.35%</text>
 <circle cx="314" cy="117" r="5" fill="#89e051"/>
 <text x="326" y="121" font-size="12" fill="#e6edf3"><title>Shell</title>Shell</text>
-<text x="568" y="121" text-anchor="end" font-size="12" fill="#b1bac4">11.87%</text>
+<text x="568" y="121" text-anchor="end" font-size="12" fill="#b1bac4">11.86%</text>
 <circle cx="30" cy="147" r="5" fill="#f1e05a"/>
 <text x="42" y="151" font-size="12" fill="#e6edf3"><title>JavaScript</title>JavaScript</text>
 <text x="284" y="151" text-anchor="end" font-size="12" fill="#b1bac4">5.09%</text>
