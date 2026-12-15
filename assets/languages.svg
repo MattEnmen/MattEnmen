@@ -5,40 +5,40 @@
 <text x="24" y="34" font-size="19" font-weight="bold" fill="#e6edf3">Lenguajes utilizados</text>
 <defs><clipPath id="bar"><rect x="24" y="52" width="552" height="12" rx="6"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="24.0000" y="52" width="191.9153" height="12" fill="#563d7c"/>
-<rect x="215.9153" y="52" width="149.2642" height="12" fill="#dea584"/>
-<rect x="365.1794" y="52" width="83.7130" height="12" fill="#3572A5"/>
-<rect x="448.8924" y="52" width="70.3304" height="12" fill="#89e051"/>
-<rect x="519.2228" y="52" width="27.7541" height="12" fill="#f1e05a"/>
-<rect x="546.9769" y="52" width="25.2202" height="12" fill="#e34c26"/>
-<rect x="572.1971" y="52" width="2.2320" height="12" fill="#000080"/>
-<rect x="574.4290" y="52" width="0.9721" height="12" fill="#ffa657"/>
-<rect x="575.4011" y="52" width="0.5989" height="12" fill="#79c0ff"/>
+<rect x="24.0000" y="52" width="186.2212" height="12" fill="#563d7c"/>
+<rect x="210.2212" y="52" width="160.5836" height="12" fill="#dea584"/>
+<rect x="370.8047" y="52" width="81.2292" height="12" fill="#3572A5"/>
+<rect x="452.0339" y="52" width="68.8735" height="12" fill="#89e051"/>
+<rect x="520.9074" y="52" width="26.9306" height="12" fill="#f1e05a"/>
+<rect x="547.8380" y="52" width="24.4719" height="12" fill="#e34c26"/>
+<rect x="572.3099" y="52" width="2.1657" height="12" fill="#000080"/>
+<rect x="574.4756" y="52" width="0.9432" height="12" fill="#ffa657"/>
+<rect x="575.4189" y="52" width="0.5811" height="12" fill="#79c0ff"/>
 </g>
 <circle cx="30" cy="87" r="5" fill="#563d7c"/>
 <text x="42" y="91" font-size="12" fill="#e6edf3"><title>CSS</title>CSS</text>
-<text x="284" y="91" text-anchor="end" font-size="12" fill="#b1bac4">34.77%</text>
+<text x="284" y="91" text-anchor="end" font-size="12" fill="#b1bac4">33.74%</text>
 <circle cx="314" cy="87" r="5" fill="#dea584"/>
 <text x="326" y="91" font-size="12" fill="#e6edf3"><title>Rust</title>Rust</text>
-<text x="568" y="91" text-anchor="end" font-size="12" fill="#b1bac4">27.04%</text>
+<text x="568" y="91" text-anchor="end" font-size="12" fill="#b1bac4">29.09%</text>
 <circle cx="30" cy="117" r="5" fill="#3572A5"/>
 <text x="42" y="121" font-size="12" fill="#e6edf3"><title>Python</title>Python</text>
-<text x="284" y="121" text-anchor="end" font-size="12" fill="#b1bac4">15.17%</text>
+<text x="284" y="121" text-anchor="end" font-size="12" fill="#b1bac4">14.72%</text>
 <circle cx="314" cy="117" r="5" fill="#89e051"/>
 <text x="326" y="121" font-size="12" fill="#e6edf3"><title>Shell</title>Shell</text>
-<text x="568" y="121" text-anchor="end" font-size="12" fill="#b1bac4">12.74%</text>
+<text x="568" y="121" text-anchor="end" font-size="12" fill="#b1bac4">12.48%</text>
 <circle cx="30" cy="147" r="5" fill="#f1e05a"/>
 <text x="42" y="151" font-size="12" fill="#e6edf3"><title>JavaScript</title>JavaScript</text>
-<text x="284" y="151" text-anchor="end" font-size="12" fill="#b1bac4">5.03%</text>
+<text x="284" y="151" text-anchor="end" font-size="12" fill="#b1bac4">4.88%</text>
 <circle cx="314" cy="147" r="5" fill="#e34c26"/>
 <text x="326" y="151" font-size="12" fill="#e6edf3"><title>HTML</title>HTML</text>
-<text x="568" y="151" text-anchor="end" font-size="12" fill="#b1bac4">4.57%</text>
+<text x="568" y="151" text-anchor="end" font-size="12" fill="#b1bac4">4.43%</text>
 <circle cx="30" cy="177" r="5" fill="#000080"/>
 <text x="42" y="181" font-size="12" fill="#e6edf3"><title>Lua</title>Lua</text>
-<text x="284" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.40%</text>
+<text x="284" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.39%</text>
 <circle cx="314" cy="177" r="5" fill="#ffa657"/>
 <text x="326" y="181" font-size="12" fill="#e6edf3"><title>Roff</title>Roff</text>
-<text x="568" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.18%</text>
+<text x="568" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.17%</text>
 <circle cx="30" cy="207" r="5" fill="#79c0ff"/>
 <text x="42" y="211" font-size="12" fill="#e6edf3"><title>Luau</title>Luau</text>
 <text x="284" y="211" text-anchor="end" font-size="12" fill="#b1bac4">0.11%</text>
