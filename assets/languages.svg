@@ -1,45 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="266" viewBox="0 0 600 266" role="img" aria-label="Lenguajes utilizados en mis proyectos">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236" role="img" aria-label="Lenguajes utilizados en mis proyectos">
 <title>Lenguajes utilizados en mis proyectos</title>
-<rect x="0.5" y="0.5" width="599" height="265" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="599" height="235" rx="12" fill="#0d1117" stroke="#30363d"/>
 <g font-family="Verdana, DejaVu Sans, sans-serif">
 <text x="24" y="34" font-size="19" font-weight="bold" fill="#e6edf3">Lenguajes utilizados</text>
 <defs><clipPath id="bar"><rect x="24" y="52" width="552" height="12" rx="6"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="24.0000" y="52" width="185.7370" height="12" fill="#563d7c"/>
-<rect x="209.7370" y="52" width="160.1661" height="12" fill="#dea584"/>
-<rect x="369.9031" y="52" width="81.0180" height="12" fill="#3572A5"/>
-<rect x="450.9212" y="52" width="68.7524" height="12" fill="#89e051"/>
-<rect x="519.6736" y="52" width="26.8606" height="12" fill="#f1e05a"/>
-<rect x="546.5342" y="52" width="24.4083" height="12" fill="#e34c26"/>
-<rect x="570.9425" y="52" width="2.3178" height="12" fill="#ffa657"/>
-<rect x="573.2603" y="52" width="2.1601" height="12" fill="#000080"/>
-<rect x="575.4204" y="52" width="0.5796" height="12" fill="#79c0ff"/>
+<rect x="24.0000" y="52" width="222.5093" height="12" fill="#dea584"/>
+<rect x="246.5093" y="52" width="112.5536" height="12" fill="#3572A5"/>
+<rect x="359.0628" y="52" width="95.8779" height="12" fill="#89e051"/>
+<rect x="454.9407" y="52" width="74.2077" height="12" fill="#563d7c"/>
+<rect x="529.1484" y="52" width="33.9090" height="12" fill="#e34c26"/>
+<rect x="563.0574" y="52" width="9.1364" height="12" fill="#f1e05a"/>
+<rect x="572.1939" y="52" width="3.0009" height="12" fill="#000080"/>
+<rect x="575.1948" y="52" width="0.8052" height="12" fill="#79c0ff"/>
 </g>
-<circle cx="30" cy="87" r="5" fill="#563d7c"/>
-<text x="42" y="91" font-size="12" fill="#e6edf3"><title>CSS</title>CSS</text>
-<text x="284" y="91" text-anchor="end" font-size="12" fill="#b1bac4">33.65%</text>
-<circle cx="314" cy="87" r="5" fill="#dea584"/>
-<text x="326" y="91" font-size="12" fill="#e6edf3"><title>Rust</title>Rust</text>
-<text x="568" y="91" text-anchor="end" font-size="12" fill="#b1bac4">29.02%</text>
-<circle cx="30" cy="117" r="5" fill="#3572A5"/>
-<text x="42" y="121" font-size="12" fill="#e6edf3"><title>Python</title>Python</text>
-<text x="284" y="121" text-anchor="end" font-size="12" fill="#b1bac4">14.68%</text>
-<circle cx="314" cy="117" r="5" fill="#89e051"/>
-<text x="326" y="121" font-size="12" fill="#e6edf3"><title>Shell</title>Shell</text>
-<text x="568" y="121" text-anchor="end" font-size="12" fill="#b1bac4">12.46%</text>
-<circle cx="30" cy="147" r="5" fill="#f1e05a"/>
-<text x="42" y="151" font-size="12" fill="#e6edf3"><title>JavaScript</title>JavaScript</text>
-<text x="284" y="151" text-anchor="end" font-size="12" fill="#b1bac4">4.87%</text>
-<circle cx="314" cy="147" r="5" fill="#e34c26"/>
-<text x="326" y="151" font-size="12" fill="#e6edf3"><title>HTML</title>HTML</text>
-<text x="568" y="151" text-anchor="end" font-size="12" fill="#b1bac4">4.42%</text>
-<circle cx="30" cy="177" r="5" fill="#ffa657"/>
-<text x="42" y="181" font-size="12" fill="#e6edf3"><title>Roff</title>Roff</text>
-<text x="284" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.42%</text>
-<circle cx="314" cy="177" r="5" fill="#000080"/>
-<text x="326" y="181" font-size="12" fill="#e6edf3"><title>Lua</title>Lua</text>
-<text x="568" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.39%</text>
-<circle cx="30" cy="207" r="5" fill="#79c0ff"/>
-<text x="42" y="211" font-size="12" fill="#e6edf3"><title>Luau</title>Luau</text>
-<text x="284" y="211" text-anchor="end" font-size="12" fill="#b1bac4">0.11%</text>
+<circle cx="30" cy="87" r="5" fill="#dea584"/>
+<text x="42" y="91" font-size="12" fill="#e6edf3"><title>Rust</title>Rust</text>
+<text x="284" y="91" text-anchor="end" font-size="12" fill="#b1bac4">40.31%</text>
+<circle cx="314" cy="87" r="5" fill="#3572A5"/>
+<text x="326" y="91" font-size="12" fill="#e6edf3"><title>Python</title>Python</text>
+<text x="568" y="91" text-anchor="end" font-size="12" fill="#b1bac4">20.39%</text>
+<circle cx="30" cy="117" r="5" fill="#89e051"/>
+<text x="42" y="121" font-size="12" fill="#e6edf3"><title>Shell</title>Shell</text>
+<text x="284" y="121" text-anchor="end" font-size="12" fill="#b1bac4">17.37%</text>
+<circle cx="314" cy="117" r="5" fill="#563d7c"/>
+<text x="326" y="121" font-size="12" fill="#e6edf3"><title>CSS</title>CSS</text>
+<text x="568" y="121" text-anchor="end" font-size="12" fill="#b1bac4">13.44%</text>
+<circle cx="30" cy="147" r="5" fill="#e34c26"/>
+<text x="42" y="151" font-size="12" fill="#e6edf3"><title>HTML</title>HTML</text>
+<text x="284" y="151" text-anchor="end" font-size="12" fill="#b1bac4">6.14%</text>
+<circle cx="314" cy="147" r="5" fill="#f1e05a"/>
+<text x="326" y="151" font-size="12" fill="#e6edf3"><title>JavaScript</title>JavaScript</text>
+<text x="568" y="151" text-anchor="end" font-size="12" fill="#b1bac4">1.66%</text>
+<circle cx="30" cy="177" r="5" fill="#000080"/>
+<text x="42" y="181" font-size="12" fill="#e6edf3"><title>Lua</title>Lua</text>
+<text x="284" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.54%</text>
+<circle cx="314" cy="177" r="5" fill="#79c0ff"/>
+<text x="326" y="181" font-size="12" fill="#e6edf3"><title>Luau</title>Luau</text>
+<text x="568" y="181" text-anchor="end" font-size="12" fill="#b1bac4">0.15%</text>
 </g></svg>
